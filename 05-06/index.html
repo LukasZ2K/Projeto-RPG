@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventário Arcano de Valdrik</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Inventário Arcano de Valdrik</h1>
+
+        <div id="painelJanela">
+            Largura: 0px | Altura: 0px
+        </div>
+    </header>
+
+    <section class="controles">
+
+        <form id="formItem">
+            <input type="text" id="nome" placeholder="Nome do Item" required>
+
+            <input type="number" id="preco" placeholder="Preço" required>
+
+            <input type="text" id="categoria" placeholder="Categoria" required>
+
+            <input type="number" id="quantidade" placeholder="Quantidade" required>
+
+            <input type="text" id="imagem" placeholder="Imagem (ex: 6.jpg)" required>
+
+            <button type="submit">Comprar e Guardar</button>
+        </form>
+
+        <div class="botoes">
+            <button id="btnDesconto">Pechincha Arcana (-10%)</button>
+            <button id="btnFiltro">Mostrar Poções</button>
+            <button id="btnInventario">Inventário Completo</button>
+            <button id="btnOuro">Contar Ouro</button>
+        </div>
+
+        <h2 id="resultado"></h2>
+
+    </section>
+
+    <main id="inventario"></main>
+
+    <script src="script.js"></script>
+</body>
+</html>
